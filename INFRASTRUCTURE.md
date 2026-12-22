@@ -61,6 +61,8 @@ Administrators
 Users
 
 - [`@epilys`](https://github.com/epilys)
+- [`@rbradford`](https://github.com/rbradford)
+- [`@RuoqingHe`](https://github.com/RuoqingHe)
 - [`@stsquad`](https://github.com/stsquad)
 
 ## Docker hub

@@ -57,15 +57,7 @@ The rust-vmm components are tested using the
 [Buildkite](https://buildkite.com/).
 
 Setting up the CI can only be done by the rust-vmm Buildkite account
-administrators:
-- [Alexandra Iordache](https://github.com/aghecenco)
-- [Alex Bennée](https://github.com/stsquad)
-- [Andreea Florescu](https://github.com/andreeaflorescu)
-- [Jonathan Woollett-Light](https://github.com/JonathanWoollett-Light)
-- [Mathew Poirier](https://github.com/mathieupoirier)
-- [Muminul Islam](https://github.com/russell-islam)
-- [Patrick Roy](https://github.com/roypat)
-- [Stefano Garzarella](https://github.com/stefano-garzarella)
+[administrators](../INFRASTRUCTURE.md#buildkite-ci).
 
 To set up the CI, you need to:
 
