@@ -8,9 +8,8 @@ In rust-vmm we have two types of maintainers:
 - repository maintainer that have admin permissions and are responsible for
   the health of one or more rust-vmm repositories.
 
-Note that we do not have a process for removing maintainers and gatekeepers.
-This means that not all the people mentioned in this document might still be
-active in the project.
+Inactive maintainers and gatekeepers are removed according to the
+[Inactive `CODEOWNERS` Policy](#inactive-codeowners-policy).
 
 ## Table of Contents
 
@@ -115,9 +114,11 @@ whenever they wish to become active again by:
 - Pinging the current maintainers, or
 - Opening a PR against the `CODEOWNERS` file to re-add themselves
 
-**Note:** The gatekeeper inactivity policy has been deferred until the monorepo
-migration is complete, at which point gatekeepers will be "codeowners for the
-repo root" and can be handled by this policy automatically.
+**Note:** This policy also applies to gatekeepers. The notification issue is
+opened in the [rust-vmm](https://github.com/rust-vmm/rust-vmm) repository, and
+inactive gatekeepers are removed from the gatekeepers team and from the
+[list of gatekeepers](#list-of-gatekeepers). They can be re-added to both by
+pinging the current gatekeepers.
 
 ### Checking for Inactive `CODEOWNERS`
 
@@ -261,14 +262,9 @@ to
 
 ### List of Gatekeepers
 
-As of 2026/07/16:
+As of 2026/12/22:
 
-- [Alexandra Iordache](https://github.com/aghecenco)
-- [Alexandru Agache](https://github.com/alexandruag)
 - [Andreea Florescu](https://github.com/andreeaflorescu)
-- [Chao Peng](https://github.com/chao-p)
-- [Jenny Mankin](https://github.com/jennymankin)
-- [Jiang Liu](https://github.com/jiangliu)
 - [Laura Loghin](https://github.com/lauralt)
 - [Manos Pitsidianakis](https://github.com/epilys)
 - [Paolo Bonzini](https://github.com/bonzini)
@@ -278,5 +274,3 @@ As of 2026/07/16:
 - [Samuel Ortiz](https://github.com/sameo)
 - [Sebastien Boeuf](https://github.com/sboeuf)
 - [Stefano Garzarella](https://github.com/stefano-garzarella)
-- [Jonathan Woollett-Light](https://github.com/JonathanWoollett-Light)
-- [Zach Reizner](https://github.com/zachreizner)
