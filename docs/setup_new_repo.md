@@ -6,8 +6,9 @@ Creating repositories is limited to the administrators of the rust-vmm
 organization. The administrators are:
 
 - [Andreea Florescu](https://github.com/andreeaflorescu)
-- [Johnathan Bryce](https://github.com/jbryce)
+- [Patrick Roy](https://github.com/roypat)
 - [Samuel Ortiz](https://github.com/sameo)
+- [Stefano Garzarella](https://github.com/stefano-garzarella)
 
 Before creating the repository you should make sure that the rust-vmm community
 is onboard with creating the repository and that they agree with the name of
