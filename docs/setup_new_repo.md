@@ -81,7 +81,7 @@ To set up the CI, you need to:
 
 Below you can see a configuration example:
 
-![](../img/buildkite_pipeline_example.png)
+![](img/buildkite_pipeline_example.png)
 
 5. Once you click on `Create Pipeline`, Buildkite will take to a page for
    setting up the the GitHub Webhook. Follow the instructions on that page.
